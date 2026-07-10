@@ -1,0 +1,7 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+PyYAML>=6.0
+imutils>=0.5.4
+
+# Optional (install separately if you want YOLOv8-based detection):
+# ultralytics>=8.0.0

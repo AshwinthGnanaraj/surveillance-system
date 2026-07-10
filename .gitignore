@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data / outputs
+data/sample_videos/*
+!data/sample_videos/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+
+# Models
+*.pt
+*.weights
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

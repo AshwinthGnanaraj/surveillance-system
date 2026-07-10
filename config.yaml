@@ -1,0 +1,29 @@
+# Runtime configuration for the surveillance detection system
+
+model: "hog"              # "hog" (default, no download needed) or "yolo" (requires ultralytics)
+yolo_weights: "yolov8n.pt" # used only when model == "yolo"
+
+detection:
+  confidence_threshold: 0.5
+  person_only: true        # if using yolo, restrict detections to the "person" class
+
+motion:
+  enabled: true
+  min_area: 800             # minimum contour area (pixels) to count as motion
+  history: 500               # MOG2 background model history length
+  var_threshold: 16
+
+roi:
+  enabled: false
+  # x, y, w, h as fractions of frame size (0-1)
+  box: [0.0, 0.0, 1.0, 1.0]
+
+alerting:
+  save_snapshots: true
+  snapshot_dir: "data/logs/snapshots"
+  log_csv: "data/logs/events.csv"
+  cooldown_seconds: 5        # minimum gap between repeated alerts
+
+display:
+  show_fps: true
+  window_name: "Surveillance Detection - CCTV"
